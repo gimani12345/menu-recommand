@@ -1,0 +1,14 @@
+# Build results
+*.exe
+*.obj
+*.o
+*.out
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+x64/
+x86/
+Debug/
+Release/
